@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AetherFlow | Smart Business & Operations Hub</title>
+    <meta name="description" content="Welcome to AetherFlow, the ultimate platform for smart business operations. Featuring data insights, automated workflows, and responsive visual design.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">
+                <div class="logo-icon">A</div>
+                <span>Aether<span class="gradient-text">Flow</span></span>
+            </a>
+            
+            <input type="checkbox" id="nav-trigger" class="nav-trigger">
+            <label for="nav-trigger" class="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-cta">
+                <!-- Theme Toggle Icon Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light and dark mode theme">
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg class="sun-icon" style="display:none;" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+                <a href="#" class="btn btn-primary trigger-modal" data-plan="General Inquiry" id="header-cta-btn">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home-hero">
+        <div class="container grid-2">
+            <div class="hero-content">
+                <h1>Smart Tools for <span class="gradient-text">Modern Businesses</span></h1>
+                <p>Streamline your enterprise workflows, analyze weather parameters, and organize team tasks in one unified, high-performance workspace.</p>
+                <div class="hero-actions">
+                    <a href="services.html" class="btn btn-primary">Our Solutions</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-graphics">
+                    <!-- Ambient Sphere Glow Background -->
+                    <div class="sphere-bg"></div>
+                    
+                    <!-- Premium Glassmorphic Dashboard Preview -->
+                    <div class="dashboard-preview-card">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 12px;">
+                            <div style="display: flex; gap: 6px;">
+                                <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444;"></span>
+                                <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B;"></span>
+                                <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981;"></span>
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">ACTIVE TELEMETRY</span>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
+                            <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; border: 1px solid rgba(255,255,255,0.04);">
+                                <span style="font-size: 0.8rem; color: var(--text-secondary);">Avg Temperature</span>
+                                <div style="font-size: 1.8rem; font-weight: 700; font-family: var(--ff-heading); margin-top: 4px; display: flex; align-items: center; gap: 8px;">
+                                    74°F
+                                    <span style="font-size: 0.75rem; color: #10B981; font-weight: 500;">+2.4% ↑</span>
+                                </div>
+                            </div>
+                            <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; border: 1px solid rgba(255,255,255,0.04);">
+                                <span style="font-size: 0.8rem; color: var(--text-secondary);">Tasks Completed</span>
+                                <div style="font-size: 1.8rem; font-weight: 700; font-family: var(--ff-heading); margin-top: 4px; display: flex; align-items: center; gap: 8px;">
+                                    12/15
+                                    <span style="font-size: 0.75rem; color: var(--secondary); font-weight: 500;">80%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div style="height: 120px; background: rgba(0,0,0,0.22); border-radius: 8px; position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: 10px;">
+                            <svg viewBox="0 0 100 30" style="width: 100%; height: 80px; overflow: visible;">
+                                <defs>
+                                    <linearGradient id="chart-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="var(--secondary)" stop-opacity="0.4"/>
+                                        <stop offset="100%" stop-color="var(--secondary)" stop-opacity="0.0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0,25 Q 15,10 30,18 T 60,8 T 90,5 T 100,5" fill="none" stroke="var(--secondary)" stroke-width="2" />
+                                <path d="M 0,25 Q 15,10 30,18 T 60,8 T 90,5 T 100,5 L 100,30 L 0,30 Z" fill="url(#chart-grad)" />
+                                <circle cx="60" cy="8" r="3" fill="var(--primary)" />
+                                <circle cx="90" cy="5" r="3" fill="#FFF" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Mini Decorative Widgets -->
+                    <div class="mini-card-1">
+                        <span style="font-size: 0.7rem; text-transform: uppercase; color: var(--text-secondary);">Weather Risk</span>
+                        <div style="font-size: 1.1rem; font-weight: 700; color: #10B981; margin-top: 4px;">Minimal Safe</div>
+                    </div>
+                    <div class="mini-card-2">
+                        <span style="font-size: 0.7rem; text-transform: uppercase; color: var(--text-secondary);">Next Reminder</span>
+                        <div style="font-size: 0.95rem; font-weight: 700; margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Review Analytics</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Grid -->
+    <section class="section-padding features-section" id="core-features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Built to Optimize <span class="gradient-text">Operations</span></h2>
+                <p>Leverage state-of-the-art tools and data connections designed specifically for fast-growing teams.</p>
+            </div>
+            <div class="grid-3">
+                <!-- Feature 1 -->
+                <div class="glass-card feature-card">
+                    <div class="feature-icon flex-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>Smart Finances</h3>
+                    <p>Track cash flow, project revenues, and analyze structural overheads using smart analytics engines.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass-card feature-card">
+                    <div class="feature-icon flex-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                    </div>
+                    <h3>Global Operations</h3>
+                    <p>Organize distributed offices and operations with live telemetry updates and collaborative workspace tools.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass-card feature-card">
+                    <div class="feature-icon flex-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <h3>Consolidated Tasks</h3>
+                    <p>A unified Todo workflow that adapts dependencies based on climate conditions, meetings, and active deadlines.</p>
+                </div>
+            </div>
+
+            <!-- Stats Showcase with Task 2 Counter Animations -->
+            <div class="grid-4 stats-container">
+                <div class="stat-item">
+                    <div class="stat-number gradient-text animate-counter" data-target="99.9" data-decimal="true" data-suffix="%">0.0%</div>
+                    <div class="stat-label">System Uptime</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number gradient-text animate-counter" data-target="24" data-suffix="/7">0/7</div>
+                    <div class="stat-label">Telemetry Connect</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number gradient-text animate-counter" data-target="14000" data-suffix="+">0+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number gradient-text animate-counter" data-target="2000000" data-suffix="+">0+</div>
+                    <div class="stat-label">Tasks Monitored</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Homepage About Teaser -->
+    <section class="section-padding" id="about-teaser">
+        <div class="container grid-2">
+            <div class="about-image-stack">
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=700" alt="Contemporary collaborative workplace setup" class="about-img-1">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=400" alt="Team meeting surrounding details" class="about-img-2">
+            </div>
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Transforming Business Operations with <span class="gradient-text-purple">Precision Data</span></h2>
+                <p style="color: var(--text-secondary); margin-bottom: 30px;">At AetherFlow, we build scalable platforms designed to bridge logical metrics, task trackers, and active environments. We believe that modern dashboard portals should adapt dynamically to the surroundings, supplying vital feedback to managers exactly when needed.</p>
+                <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 40px;">
+                    <div style="display: flex; gap: 16px; align-items: center;">
+                        <span style="width: 24px; height: 24px; border-radius: 50%; background: rgba(168,85,247,0.15); color: var(--tertiary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 700;">✓</span>
+                        <span style="font-weight: 500;">Tailored metrics tracking dashboards.</span>
+                    </div>
+                    <div style="display: flex; gap: 16px; align-items: center;">
+                        <span style="width: 24px; height: 24px; border-radius: 50%; background: rgba(168,85,247,0.15); color: var(--tertiary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 700;">✓</span>
+                        <span style="font-weight: 500;">Smart location-based meteorological calculations.</span>
+                    </div>
+                </div>
+                <a href="about.html" class="btn btn-secondary">Learn Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Task 2 Slider) -->
+    <section class="section-padding" style="background: rgba(6, 9, 17, 0.3);" id="home-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Loved by <span class="gradient-text">Forward Thinkers</span></h2>
+                <p>See why high-growth enterprises are switching to AetherFlow telemetry tools.</p>
+            </div>
+            
+            <div class="slider-container">
+                <div class="slider-wrapper" id="slider-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <blockquote>"AetherFlow has completely redefined how we manage our physical distribution warehouses. Linking local heat updates with driver schedules reduced worker fatigue spikes by 35%."</blockquote>
+                            <div class="slide-author">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100" alt="Samantha Miller - Director of Operations">
+                                <div>
+                                    <h4>Samantha Miller</h4>
+                                    <span>Director of Operations, SwiftLogix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <blockquote>"The dashboard UI is stunning. What's more exciting is how lightweight the page renders. Our operational teams instantly see changing project states directly, even on low-coverage networks."</blockquote>
+                            <div class="slide-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="Marcus Vance - Technical Lead">
+                                <div>
+                                    <h4>Marcus Vance</h4>
+                                    <span>Technical Lead, CloudVanguard</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <blockquote>"Switching to their location-based dynamic checklists solved three major security bottlenecks in our offshore drilling tasks. Truly a smart dashboard platform."</blockquote>
+                            <div class="slide-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100" alt="James K. - Infrastructure Architect">
+                                <div>
+                                    <h4>James Keith</h4>
+                                    <span>Infrastructure Architect, OceanOil Co.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slider controllers -->
+                <button class="slider-btn prev-btn" id="slider-prev" aria-label="Previous Slide">&lt;</button>
+                <button class="slider-btn next-btn" id="slider-next" aria-label="Next Slide">&gt;</button>
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="logo" id="footer-logo">
+                    <div class="logo-icon">A</div>
+                    <span>Aether<span class="gradient-text">Flow</span></span>
+                </a>
+                <p class="footer-desc">Empowering modern enterprises with responsive web solutions, real-time metrics, and streamlined operations.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Solutions</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Cloud Consulting</a></li>
+                    <li><a href="services.html">Data Analytics</a></li>
+                    <li><a href="services.html">Dashboard Integration</a></li>
+                    <li><a href="services.html">System Optimization</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Newsletter</h4>
+                <p style="color: var(--text-secondary); font-size: 0.925rem;">Stay updated with our latest technology trends and dashboard upgrades.</p>
+                <form class="newsletter-form" id="newsletter-form-footer">
+                    <input type="email" class="form-control" placeholder="Enter email" required id="newsletter-email">
+                    <button type="submit" class="btn btn-primary" id="newsletter-submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 AetherFlow Solutions. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="#" class="social-circle" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                </a>
+                <a href="#" class="social-circle" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="social-circle" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Task 2: Modal Request Popup Overlay -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box">
+            <button class="modal-close" id="modal-close" aria-label="Close request dialog">&times;</button>
+            <h2 style="font-size: 1.75rem; margin-bottom: 8px;">Request a Quote</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 0.95rem;">Provide your email and our operational consultants will review your plan specifics.</p>
+            <form id="modalForm">
+                <div class="form-group">
+                    <label for="modal-name" class="form-label">Full Name</label>
+                    <input type="text" id="modal-name" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="modal-email" class="form-label">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="modal-subject" class="form-label">Plan / Subject</label>
+                    <input type="text" id="modal-subject" class="form-control" placeholder="Inquiry Details">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Task 2: Back to Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll back to top">
+        ↑
+    </button>
+
+    <!-- Link the JavaScript application logic -->
+    <script src="js/app.js"></script>
+</body>
+</html>
